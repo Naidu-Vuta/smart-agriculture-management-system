@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Crop Disease Detection | Smart Agriculture</title>
+
+    <link rel="stylesheet" href="css/disease.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>🌱 Smart Agriculture</h2>
+        <a href="dashboard.html">Back to Dashboard</a>
+    </header>
+
+    <main class="container">
+
+        <section class="heading">
+            <h1>🍃 Crop Disease Detection</h1>
+            <p>Upload a crop leaf image to detect possible diseases using AI.</p>
+        </section>
+
+        <section class="upload-container">
+
+            <h2>Upload Leaf Image</h2>
+
+            <form id="diseaseForm">
+
+                <label for="leafImage">
+                    Select Crop Leaf Image
+                </label>
+
+                <input
+                    type="file"
+                    id="leafImage"
+                    accept="image/*"
+                    required
+                >
+
+                <button type="submit">
+                    Detect Disease
+                </button>
+
+            </form>
+
+            <div id="imageResult" aria-live="polite"></div>
+
+            <div id="diseaseResult" aria-live="polite"></div>
+
+        </section>
+
+        <p class="disclaimer">
+            Note: Results are AI-based estimates from a model trained on
+            38 PlantVillage leaf classes. They may be wrong for other crops
+            or unclear photos. Confirm with an agricultural expert.
+        </p>
+
+    </main>
+
+    <script src="js/disease.js"></script>
+
+</body>
+</html>

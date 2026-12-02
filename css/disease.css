@@ -1,0 +1,160 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f7f0;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #2e7d32;
+    color: white;
+    padding: 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 22px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    background: #1b5e20;
+    padding: 10px 15px;
+    border-radius: 6px;
+}
+
+header a:hover {
+    background: #145218;
+}
+
+/* Main Container */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Heading */
+.heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.heading h1 {
+    color: #2e7d32;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.heading p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* Upload Container */
+.upload-container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.upload-container h2 {
+    color: #2e7d32;
+    margin-bottom: 20px;
+}
+
+/* Form */
+form label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    border: 2px dashed #81c784;
+    border-radius: 8px;
+    background: #f9fff9;
+    margin-bottom: 20px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1b5e20;
+}
+
+/* Image Preview */
+#imageResult {
+    margin-top: 25px;
+    text-align: center;
+}
+
+#imageResult img {
+    max-width: 100%;
+    max-height: 400px;
+    margin-top: 15px;
+    border-radius: 10px;
+    border: 2px solid #c8e6c9;
+}
+
+#imageResult p {
+    margin-top: 10px;
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+/* Disclaimer */
+.disclaimer {
+    margin-top: 25px;
+    padding: 15px;
+    background: #fff3cd;
+    border-left: 5px solid #ffc107;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #856404;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .container {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .heading h1 {
+        font-size: 25px;
+    }
+
+    .upload-container {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f8f3;
+    color: #263b2b;
+}
+
+header {
+    background: #176b3a;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    width: 90%;
+    max-width: 750px;
+    margin: 40px auto;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.heading h1 {
+    color: #176b3a;
+    margin-bottom: 12px;
+}
+
+.heading p {
+    color: #647568;
+    line-height: 1.6;
+}
+
+.form-container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.form-container h2 {
+    color: #176b3a;
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin: 16px 0 8px;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccd8ce;
+    border-radius: 6px;
+    font-size: 15px;
+    background: white;
+}
+
+form button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    background: #218c4b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #176b3a;
+}
+
+.result-container {
+    margin-top: 25px;
+}
+
+.irrigation-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #218c4b;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.irrigation-card h2 {
+    color: #176b3a;
+    margin-bottom: 12px;
+}
+
+.irrigation-card p {
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+.disclaimer {
+    color: #647568;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 20px 0;
+}
+
+@media (max-width: 550px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .form-container {
+        padding: 20px;
+    }
+}

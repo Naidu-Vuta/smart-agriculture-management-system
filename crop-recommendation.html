@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Crop Recommendation | Smart Agriculture</title>
+
+    <link rel="stylesheet" href="css/crop.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>🌱 Smart Agriculture</h2>
+        <a href="dashboard.html">Back to Dashboard</a>
+    </header>
+
+    <main class="container">
+
+        <section class="heading">
+            <h1>Crop Recommendation System</h1>
+            <p>Enter your soil details to explore suitable crops.</p>
+        </section>
+
+        <section class="form-container">
+
+            <h2>Enter Soil Information</h2>
+
+            <form id="cropForm">
+
+                <label for="ph">Soil pH (0 to 14)</label>
+                <input type="number" id="ph"
+                    min="0" max="14" step="0.1"
+                    placeholder="Example: 6.5" required>
+
+                <label for="nitrogen">Nitrogen (N)</label>
+                <input type="number" id="nitrogen"
+                    min="0" max="200"
+                    placeholder="Enter nitrogen value" required>
+
+                <label for="phosphorus">Phosphorus (P)</label>
+                <input type="number" id="phosphorus"
+                    min="0" max="200"
+                    placeholder="Enter phosphorus value" required>
+
+                <label for="potassium">Potassium (K)</label>
+                <input type="number" id="potassium"
+                    min="0" max="200"
+                    placeholder="Enter potassium value" required>
+
+                <label for="soil">Select Soil Type</label>
+                <select id="soil" required>
+                    <option value="">Choose soil type</option>
+                    <option value="loamy">Loamy Soil</option>
+                    <option value="clay">Clay Soil</option>
+                    <option value="sandy">Sandy Soil</option>
+                    <option value="black">Black Soil</option>
+                    <option value="red">Red Soil</option>
+                </select>
+
+                <label for="season">Select Farming Season</label>
+                <select id="season" required>
+                    <option value="">Choose season</option>
+                    <option value="kharif">Kharif</option>
+                    <option value="rabi">Rabi</option>
+                    <option value="zaid">Zaid</option>
+                </select>
+
+                <button type="submit">
+                    Recommend Crops
+                </button>
+
+            </form>
+
+        </section>
+
+        <section id="result" class="result-container" aria-live="polite">
+        </section>
+
+        <p class="disclaimer">
+            Note: This is an educational demonstration using sample
+            rules, not a validated agricultural recommendation.
+            Actual crop selection depends on local climate, water,
+            soil testing and regional agricultural guidance.
+        </p>
+
+    </main>
+
+    <script src="js/crop.js"></script>
+
+</body>
+</html>

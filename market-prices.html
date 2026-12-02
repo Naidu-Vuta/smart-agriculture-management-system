@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Market Prices | Smart Agriculture</title>
+    <link rel="stylesheet" href="css/market-prices.css">
+</head>
+<body>
+
+<header class="header">
+    <h2>🌾 Smart Agriculture</h2>
+    <a href="dashboard.html">← Back to Dashboard</a>
+</header>
+
+<main class="container">
+
+    <h1>Live Agricultural Market Prices</h1>
+    <p class="subtitle">
+        Check and compare current agricultural mandi prices.
+    </p>
+
+    <div class="status" id="apiStatus">
+        Connecting to market price server...
+    </div>
+
+    <section class="filters">
+
+        <input
+            type="text"
+            id="searchCrop"
+            placeholder="Search crop name..."
+        >
+
+        <input
+            type="text"
+            id="searchMarket"
+            placeholder="Search market name..."
+        >
+
+        <button onclick="filterPrices()">Search</button>
+        <button class="reset" onclick="resetFilters()">Reset</button>
+        <button onclick="loadMarketPrices()">Refresh Prices</button>
+
+    </section>
+
+    <section class="summary">
+
+        <div class="card">
+            <h3>Total Crops</h3>
+            <p id="totalCrops">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Markets</h3>
+            <p id="totalMarkets">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Highest Modal Price</h3>
+            <p id="highestPrice">₹0</p>
+        </div>
+
+    </section>
+
+    <h2>Available Market Prices</h2>
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Crop</th>
+                    <th>Market</th>
+                    <th>Min Price</th>
+                    <th>Max Price</th>
+                    <th>Modal Price</th>
+                    <th>Unit</th>
+                    <th>Arrival Date</th>
+                </tr>
+            </thead>
+
+            <tbody id="priceTable">
+                <tr>
+                    <td colspan="7">Loading prices...</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <p id="noResults"></p>
+
+    <p class="notice">
+        Source: AGMARKNET via third-party API.
+        Prices are wholesale mandi prices per quintal.
+        Check the arrival date before making selling decisions.
+    </p>
+
+</main>
+
+<script src="js/market-prices.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Dashboard | Smart Agriculture</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <header class="dashboard-header">
+        <h2>🌱 Smart Agriculture</h2>
+        <a href="index.html">Back to Home</a>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <h1>Welcome, Farmer!</h1>
+            <p>Manage your farm with smart technology.</p>
+        </section>
+
+        <section class="overview">
+            <div class="stat-card">
+                <h3>🌾</h3>
+                <h2>6</h2>
+                <p>Smart Modules</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>🌱</h3>
+                <h2>0</h2>
+                <p>Selected Crops</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>💧</h3>
+                <h2>0</h2>
+                <p>Irrigation Records</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>💰</h3>
+                <h2 id="dashboardExpenses">₹0</h2>
+<p>Farm Expenses</p>
+            </div>
+        </section>
+
+        <section class="modules-section">
+            <h2>Farm Management Modules</h2>
+
+            <div class="module-grid">
+
+                <div class="module-card">
+                    <h3>🌾 Crop Recommendation</h3>
+                    <p>Find suitable crops using soil information.</p>
+                    <a href="crop-recommendation.html">
+    <button type="button">Explore</button>
+</a>
+                </div>
+
+                <div class="module-card">
+    <h3>🌤️ Weather Monitoring</h3>
+
+    <p>Check weather conditions and forecasts.</p>
+
+    <a href="weather.html">
+        <button type="button">Explore</button>
+    </a>
+</div>
+
+                <div class="module-card">
+    <h3>💧 Smart Irrigation</h3>
+
+    <p>Manage soil moisture and irrigation needs.</p>
+
+    <a href="irrigation.html">
+        <button type="button">Explore</button>
+    </a>
+</div>
+
+               
+<div class="module-card">
+    <h3>🍃 Crop Disease Detection</h3>
+    <p>Upload crop leaf images to detect possible plant diseases using AI.</p>
+    <a href="disease-detection.html">
+        <button>Open Disease Detection</button>
+    </a>
+</div>
+
+
+                <div class="module-card">
+    <h3>💰 Farm Management</h3>
+    <p>Track farm expenses and income.</p>
+    <a href="farm-management.html">
+        <button type="button">Explore</button>
+    </a>
+</div>
+
+                <div class="module-card">
+                    <h3>📈 Market Prices</h3>
+                    <p>View crop prices and market information.</p>
+                    <a href="market-prices.html">
+                        <button type="button">Explore</button>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> Smart Agriculture Management System</p>
+    </footer>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>

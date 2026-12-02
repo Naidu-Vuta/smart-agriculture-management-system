@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Monitoring | Smart Agriculture</title>
+
+    <link rel="stylesheet" href="css/weather.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>🌱 Smart Agriculture</h2>
+        <a href="dashboard.html">Back to Dashboard</a>
+    </header>
+
+    <main class="container">
+
+        <section class="heading">
+            <h1>🌤️ Weather Monitoring</h1>
+            <p>Check current weather conditions for your farming location.</p>
+        </section>
+
+        <section class="weather-search">
+
+            <h2>Enter Your Location</h2>
+
+            <form id="weatherForm">
+
+                <label for="city">City Name</label>
+
+                <input
+                    type="text"
+                    id="city"
+                    placeholder="Example: Hyderabad"
+                    required
+                >
+
+                <button type="submit" id="searchButton">
+                    Check Weather
+                </button>
+
+            </form>
+
+            <p id="message" aria-live="polite"></p>
+
+        </section>
+
+        <section id="weatherResult" class="weather-result">
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> Smart Agriculture Management System</p>
+    </footer>
+
+    <script src="js/weather.js"></script>
+
+</body>
+</html>

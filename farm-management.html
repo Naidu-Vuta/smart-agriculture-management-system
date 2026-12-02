@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Farm Management | Smart Agriculture</title>
+
+    <link rel="stylesheet" href="css/farm.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>🌱 Smart Agriculture</h2>
+        <a href="dashboard.html">Back to Dashboard</a>
+    </header>
+
+    <main class="container">
+
+        <section class="heading">
+            <h1>🚜 Farm Management</h1>
+            <p>Track your farm expenses and income.</p>
+        </section>
+
+        <section class="summary-cards">
+            <div class="summary-card">
+                <h3>Total Income</h3>
+                <p id="totalIncome">₹0.00</p>
+            </div>
+            <div class="summary-card">
+                <h3>Total Expenses</h3>
+                <p id="totalExpense">₹0.00</p>
+            </div>
+            <div class="summary-card">
+                <h3>Net Balance</h3>
+                <p id="netBalance">₹0.00</p>
+            </div>
+        </section>
+
+        <section class="form-card">
+            <h2>Add Farm Record</h2>
+
+            <form id="farmForm">
+
+                <label for="recordDate">Date</label>
+                <input type="date" id="recordDate" required>
+
+                <label for="recordType">Type</label>
+                <select id="recordType" required>
+                    <option value="">Select type</option>
+                    <option value="Income">Income</option>
+                    <option value="Expense">Expense</option>
+                </select>
+
+                <label for="recordCategory">Category</label>
+                <select id="recordCategory" required>
+                    <option value="">Select category</option>
+                    <option value="Seeds">Seeds</option>
+                    <option value="Fertilizer">Fertilizer</option>
+                    <option value="Pesticide">Pesticide</option>
+                    <option value="Labour">Labour</option>
+                    <option value="Irrigation">Irrigation</option>
+                    <option value="Machinery">Machinery</option>
+                    <option value="Crop Sale">Crop Sale</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="recordDescription">Description (optional)</label>
+                <input type="text" id="recordDescription" placeholder="Example: 50 kg urea">
+
+                <label for="recordAmount">Amount (₹)</label>
+                <input type="number" id="recordAmount" min="1" step="0.01" placeholder="Enter amount" required>
+
+                <button type="submit">Save Record</button>
+            </form>
+
+            <p id="farmMessage" aria-live="polite"></p>
+        </section>
+
+        <section class="table-card">
+            <h2>Farm Records</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Type</th>
+                            <th>Category</th>
+                            <th>Description</th>
+                            <th>Amount</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="farmTableBody"></tbody>
+                </table>
+            </div>
+
+            <p id="noRecords">No farm records added yet.</p>
+        </section>
+
+    </main>
+
+    <script src="js/farm.js"></script>
+
+</body>
+</html>
